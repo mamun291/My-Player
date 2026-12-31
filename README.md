@@ -1,5 +1,5 @@
 # My-Player
-name: Build APK
+name: .github/workflows/build.yml, build.yml
 on: [push, workflow_dispatch]
 jobs:
   build:
